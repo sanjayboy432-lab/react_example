@@ -1,0 +1,71 @@
+/* Navbar container */
+.nav {
+  background-color: white;
+  padding: 15px 40px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  font-family: "Times New Roman", Times, serif;
+  position: sticky; 
+  top: 0;           
+  z-index: 1000;    
+}
+span.colour{
+  color: orange;
+}
+/* Inner container */
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo */
+.logo-box {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  margin-left: 10px;
+}
+
+.logo {
+  width: 45px;
+  height: 45px;
+  margin-right: 10px;
+}
+
+.brand-text {
+  font-size: 24px;
+  font-weight: bold;
+  color: black;
+}
+
+/* Menu */
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-left: 920px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+  position: relative;
+}
+
+/* Hover underline */
+.menu a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: blue;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+.menu a:hover::after {
+  width: 100%;
+}
+

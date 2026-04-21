@@ -1,0 +1,437 @@
+/* --- GLOBAL STYLES --- */
+html {
+  scroll-behavior: smooth;
+}
+* {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* --- HERO SECTION UPDATED --- */
+.bg-image {
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    /* justify-content: center;  <-- Idhu center pannum, so remove panniten */
+    align-items: flex-start;    /* Top-la iruka */
+    padding-top: 150px;         /* Top-la irunthu konjam gap */
+    padding-left: 50px;         /* Left-la irunthu konjam gap */
+}
+
+.head {
+    text-align: left;           /* Text left-la align aagum */
+    animation: fadeIn 2s ease-in-out;
+}
+
+/* Meedhi styles ellam namma munnadi align panna maariyae maintain pannikalam */
+
+.title {
+    font-weight: bold;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* --- TEXT CONTENT SECTIONS --- */
+.one, .two {
+    padding: 0 20px;
+    margin-bottom: 20px;
+}
+
+.content {
+    font-weight: 400;
+    line-height: 1.6;
+}
+/* beast deals */
+.best-deals-wrapper {
+    background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%);
+}
+
+.deal-card {
+    background: #fff;
+    border-radius: 20px;
+    border: 1px solid #eee;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    height: 100%;
+}
+
+.deal-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    border-color: #ff4d4d; /* Use your primary brand color here */
+}
+
+/* Make the middle card pop slightly more */
+.deal-card.highlighted   {
+    background: #ffffff;
+    border-bottom: 4px solid #ff4d4d;
+}
+
+.icon-box {
+    font-size: 3rem;
+    display: inline-block;
+    padding: 15px;
+    border-radius: 50%;
+    background: #fff5f5;
+    margin-bottom: 20px;
+}
+
+.deal-card h4 {
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.deal-card p {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* --- CATEGORY CARDS --- */
+/* Container for the card */
+.category-card-premium {
+    position: relative;
+    border-radius: 20px; /* High-end rounded corners */
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    height: 300px; /* Fixed height for uniformity */
+}
+
+/* The wrapper that holds image and overlay */
+.image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.category-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* The Dark Overlay (Starts transparent) */
+.category-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 60%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding-bottom: 30px;
+    opacity: 0; /* Hidden by default */
+    transition: opacity 0.4s ease;
+}
+
+/* Text Styling */
+.category-name {
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transform: translateY(20px); /* Start lower */
+    transition: transform 0.4s ease;
+}
+
+/* Subtle line decoration below text */
+.category-line {
+    width: 40px;
+    height: 3px;
+    background-color: #ff4d4d; /* Your brand color */
+    margin-top: 10px;
+    transform: scaleX(0);
+    transition: transform 0.4s ease;
+}
+
+/* --- HOVER STATES --- */
+
+/* 1. Scale Image */
+.category-card-premium:hover .category-img {
+    transform: scale(1.1);
+}
+
+/* 2. Show Overlay */
+.category-card-premium:hover .category-overlay {
+    opacity: 1;
+}
+
+/* 3. Slide Text Up */
+.category-card-premium:hover .category-name {
+    transform: translateY(0);
+}
+
+/* 4. Expand Line */
+.category-card-premium:hover .category-line {
+    transform: scaleX(1);
+}
+
+/* Hover Effects */
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.08);
+}
+
+/* --- SERVICES SECTION --- */
+.services-container {
+    padding: 80px 50px;
+    background: #f9f9f9;
+}
+
+.services-title {
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+.services-title span {
+    color: #ff6b57;
+    font-style: italic;
+}
+
+.services-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.services-left {
+    width: 50%;
+}
+
+.services-right {
+    width: 45%;
+}
+
+.services-right img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* --- SERVICE ITEMS & ANIMATIONS UPDATED --- */
+.service-item {
+    margin-bottom: 30px;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out; /* Smooth transition instead of direct animation */
+}
+
+/* Scroll panni ulla varumbothu trigger aaga */
+.service-item.animate-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Delays for step-by-step appearance */
+.service-item.animate-visible:nth-child(1) { transition-delay: 0.2s; }
+.service-item.animate-visible:nth-child(2) { transition-delay: 0.4s; }
+.service-item.animate-visible:nth-child(3) { transition-delay: 0.6s; }
+
+/* Puriyanum nu keyframes remove panniten, transition thaan ippo better */
+
+.service-item h4 {
+    color: #333;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.service-item p {
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 15px;
+    color: #666;
+}
+
+/* --- RESPONSIVE DESIGN --- */
+@media (max-width: 992px) {
+    .services-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .services-left, .services-right {
+        width: 100%;
+    }
+
+    .services-right {
+        margin-top: 40px;
+    }
+    
+    .head {
+        margin: 0;
+    }
+}
+
+/* seals team */
+
+/* Container for the Sales Team card */
+.sales-card-premium {
+    position: relative;
+    border-radius: 20px; /* High-end rounded corners */
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    height: 350px; /* Adjust height as needed, but this creates a uniform grid */
+}
+
+/* The wrapper that holds image and overlay */
+.sales-image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.sales-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Crucial for varying image aspect ratios */
+    object-position: top; /* Ensures faces aren't cut off if images are tall */
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* The Dark Overlay (Starts transparent) */
+.sales-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0) 60%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding-bottom: 30px;
+    opacity: 0; /* Hidden by default */
+    transition: opacity 0.4s ease;
+}
+
+/* Salesperson Name Styling */
+.sales-name {
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.25rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    text-align: center;
+    transform: translateY(20px); /* Start lower */
+    transition: transform 0.4s ease;
+    padding: 0 15px; /* Side padding for long names */
+}
+
+/* Subtle line decoration below text */
+.sales-line {
+    width: 40px;
+    height: 3px;
+    background-color: #ff4d4d; /* Match your brand color from the category section */
+    margin-top: 10px;
+    transform: scaleX(0);
+    transition: transform 0.4s ease;
+}
+
+/* --- HOVER STATES --- */
+
+/* 1. Scale Image */
+.sales-card-premium:hover .sales-img {
+    transform: scale(1.1);
+}
+
+/* 2. Show Overlay */
+.sales-card-premium:hover .sales-overlay {
+    opacity: 1;
+}
+
+/* 3. Slide Text Up */
+.sales-card-premium:hover .sales-name {
+    transform: translateY(0);
+}
+
+/* 4. Expand Line */
+.sales-card-premium:hover .sales-line {
+    transform: scaleX(1);
+}
+
+
+/* Avaliable cars  */
+
+.brand-section {
+  padding: 60px 5%;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.brand-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #222;
+  text-transform: uppercase;
+}
+
+.brand-grid {
+  display: grid;
+  /* Automatically fits items: min 150px, max expand */
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.brand-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  border: 1px solid #f0f0f0;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.brand-item img {
+  max-width: 100px;
+  height: auto;
+  filter: grayscale(100%); /* Makes it look uniform */
+  opacity: 0.6;
+  transition: 0.3s ease;
+}
+
+/* Hover effects */
+.brand-item:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transform: translateY(-5px);
+  border-color: #ddd;
+}
+
+.brand-item:hover img {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+/* footer  */
+

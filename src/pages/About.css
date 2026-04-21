@@ -1,0 +1,82 @@
+/* Color Palette & Variables */
+:root {
+  --gold-gradient: linear-gradient(135deg, #d4af37 0%, #f9e29c 50%, #b8860b 100%);
+  --soft-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  --hover-shadow: 0 20px 40px rgba(212, 175, 55, 0.15);
+}
+
+.about-section {
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.gold-text {
+  color: #b8860b;
+  letter-spacing: 2px;
+}
+
+.section-title {
+  color: #1a1a1a;
+}
+
+/* Title Separator Line */
+.title-separator {
+  width: 60px;
+  height: 4px;
+  background: var(--gold-gradient);
+  border-radius: 2px;
+}
+
+.custom-max-width {
+  max-width: 700px;
+}
+
+/* Feature Card Styling */
+.feature-card {
+  padding: 3rem 2rem;
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 24px;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  position: relative;
+  z-index: 1;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--hover-shadow);
+  border-color: rgba(212, 175, 55, 0.3);
+}
+
+/* Icon Wrapper with a subtle gold glow */
+.icon-wrapper {
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fffdf5;
+  color: #b8860b;
+  border-radius: 20px;
+  box-shadow: var(--soft-shadow);
+  transition: all 0.3s ease;
+  margin: 0 auto; /* Centers icon */
+}
+
+.feature-card:hover .icon-wrapper {
+  background: var(--gold-gradient);
+  color: #fff;
+  transform: rotate(-5deg) scale(1.1);
+}
+
+.feature-card h3 {
+  color: #2d2d2d;
+  transition: color 0.3s ease;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .feature-card {
+    padding: 2rem 1.5rem;
+  }
+}
