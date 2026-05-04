@@ -59,7 +59,7 @@ span.colour{
   position: absolute;
   width: 0%;
   height: 2px;
-  background: blue;
+  background:#e74c3c;
   left: 0;
   bottom: -5px;
   transition: 0.3s;
